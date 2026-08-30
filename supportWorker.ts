@@ -5,7 +5,14 @@ export const supportWorker: jobMatrix = {
     jobs: [
         {
           jobTitles: [
-             { title: "" } // TODO
+             { title: "Office Assistant Grade 3" },  
+             { title: "Masaikathu Grade 3" }, 
+             { title: "Housekeeper Grade 3" }, 
+             { title: "Janitor Grade 3" }, 
+             { title: "Special Support Assistant Grade 3" }, 
+             { title: "Foreman Grade 3" }, 
+             { title: "Campus Assistant Grade 3" }, 
+             { title: "Support Assistant Grade 3" }, 
           ],
           publicServiceRank: 3,
           attendanceAllowance: 75,
@@ -18,7 +25,14 @@ export const supportWorker: jobMatrix = {
         },
         {
           jobTitles: [
-             { title: "" } //TODO
+             { title: "Office Assistant Grade 2" },  
+             { title: "Masaikathu Grade 2" }, 
+             { title: "Housekeeper Grade 2" }, 
+             { title: "Janitor Grade 2" }, 
+             { title: "Special Support Assistant Grade 2" }, 
+             { title: "Foreman Grade 2" }, 
+             { title: "Campus Assistant Grade 2" }, 
+             { title: "Support Assistant Grade 2" }, { title: "" } //TODO
           ],
           publicServiceRank: 2,
           attendanceAllowance: 65,
@@ -31,7 +45,14 @@ export const supportWorker: jobMatrix = {
         },
         {
           jobTitles: [
-             { title: "" } //TODO
+             { title: "Office Assistant Grade 1" },  
+             { title: "Masaikathu Grade 1" }, 
+             { title: "Housekeeper Grade 1" }, 
+             { title: "Janitor Grade 1" }, 
+             { title: "Special Support Assistant Grade 1" }, 
+             { title: "Foreman Grade 1" }, 
+             { title: "Campus Assistant Grade 1" }, 
+             { title: "Support Assistant Grade 1" },  //TODO
           ],
           publicServiceRank: 1,
           attendanceAllowance: 60,
