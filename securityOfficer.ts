@@ -5,7 +5,9 @@ export const securityOfficer: jobMatrix = {
     jobs: [
         {
           jobTitles: [
-             { title: "" } // TODO
+             { title: "Security Officer Grade 3" }, 
+             { title: "Security Guard Grade 3" }, 
+             { title: "Watcher Grade 3" }, 
           ],
           publicServiceRank: 3,
           attendanceAllowance: 75,
@@ -18,7 +20,9 @@ export const securityOfficer: jobMatrix = {
         },
         {
           jobTitles: [
-             { title: "" } // TODO
+             { title: "Security Officer Grade 2" }, 
+             { title: "Security Guard Grade 2" }, 
+             { title: "Watcher Grade 2" }, 
           ],
           publicServiceRank: 2,
           attendanceAllowance: 65,
@@ -31,7 +35,9 @@ export const securityOfficer: jobMatrix = {
         },
         {
           jobTitles: [
-             { title: "" } // TODO
+             { title: "Security Officer Grade 1" }, 
+             { title: "Security Guard Grade 1" }, 
+             { title: "Watcher Grade 1" }, 
           ],
           publicServiceRank: 1,
           attendanceAllowance: 60,
