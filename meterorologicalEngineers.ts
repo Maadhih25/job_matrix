@@ -1,6 +1,6 @@
 import type { jobMatrix } from "./types";
 
-const meteorologicalEngineers: jobMatrix = {
+export const meteorologicalEngineers: jobMatrix = {
     matrixName: "Meteorological Engineers",
     jobs: [
         {

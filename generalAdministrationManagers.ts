@@ -17,7 +17,7 @@ export const generalAdministrationManagers: jobMatrix = {
             jobSteps: [
                 {step: 1, jobAllowance: 10465},
                 {step: 2, jobAllowance: 12035},
-                {step: 2, jobAllowance: 13605},
+                {step: 3, jobAllowance: 13605},
             ]
         },
         {

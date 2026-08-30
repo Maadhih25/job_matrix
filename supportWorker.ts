@@ -32,7 +32,7 @@ export const supportWorker: jobMatrix = {
              { title: "Special Support Assistant Grade 2" }, 
              { title: "Foreman Grade 2" }, 
              { title: "Campus Assistant Grade 2" }, 
-             { title: "Support Assistant Grade 2" }, { title: "" } //TODO
+             { title: "Support Assistant Grade 2" }, { title: "" }
           ],
           publicServiceRank: 2,
           attendanceAllowance: 65,
